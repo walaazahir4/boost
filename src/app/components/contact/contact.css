@@ -1,0 +1,92 @@
+.container-fluid {
+    background: linear-gradient(180deg, #28ACDB 50%, #343C4C 100%);
+    padding: 70px;
+}
+
+.ready {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+}
+
+.transform {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+}
+
+.start-btn {
+    width: 320;
+    height: 62px;
+    gap: 16px;
+    opacity: 0.8;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    border-radius: 30px;
+    background-color: rgba(106, 199, 232, 1);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+}
+
+.request-btn {
+    width: 300px;
+    height: 62px;
+    gap: 16px;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    border-radius: 30px;
+    background-color: transparent;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+
+@media (max-width: 576px) {
+
+    .ready {
+        font-size: 28px; 
+        line-height: 120%;
+    }
+
+    .transform {
+        font-size: 16px;   
+    }
+
+    .start-btn {
+        font-size: 10px;  
+    }
+
+    .request-btn {
+        font-size: 15px;  
+    }
+}

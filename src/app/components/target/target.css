@@ -1,0 +1,197 @@
+.container-fluid {
+    padding: 50px;
+    background-color: rgba(40, 172, 219, 1);
+    right: 0;
+    left: 0
+}
+
+.user-img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+
+.bg-btn {
+    background-color: rgba(255, 145, 42, 1);
+    width: 282px;
+    height: 50px;
+    gap: 8px;
+    padding-top: 8px;
+    padding-right: 8px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    border-radius: 25px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+}
+
+.text-p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+}
+
+.text-span {
+    color: rgba(255, 145, 42, 1)
+}
+
+.text-builder {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 150%;
+    vertical-align: middle;
+    color: white;
+    text-align: center;
+
+}
+
+.boss-builder {
+    width: 791px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custom-card {
+    width: 180px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+    background-color: rgba(178, 214, 227, 0.1);
+
+    width: 201.60000610351562px;
+    height: 243px;
+    gap: 8px;
+    border-radius: 12px;
+    padding: 20px;
+    border-right: 1px solid rgb(206, 202, 202);
+    border-left: 1px solid rgb(206, 202, 202);
+}
+
+.edit-img {
+    width: 40px;
+    height: 40px;
+    top: 4px;
+    left: 4px;
+
+}
+
+.corporate {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 150%;
+    color: white;
+}
+
+.seeking {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 125%;
+    color: white;
+
+}
+
+
+@media (max-width: 576px) {
+
+    .container-fluid {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .text-p {
+        font-size: 24px;
+    }
+
+    .text-builder {
+        font-size: 16px;
+    }
+
+    .boss-builder {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .bg-btn {
+        width: 100%;
+        height: auto;
+        font-size: 14px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    .custom-card {
+        width: 100%;
+        height: auto;
+    }
+
+    .edit-img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .corporate {
+        font-size: 14px;
+    }
+
+    .seeking {
+        font-size: 12px;
+    }
+}
+
+
+@media (max-width: 992px) {
+
+    .boss-builder {
+        width: 100%;
+    }
+
+    .text-p {
+        font-size: 30px;
+    }
+
+    .text-builder {
+        font-size: 18px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+    }
+
+    .custom-card {
+        width: 100%;
+    }
+}

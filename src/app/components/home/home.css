@@ -1,0 +1,246 @@
+.main-header {
+  position: relative;
+  background: url("/images/07.png") center/cover no-repeat;
+  min-height: 100vh;
+}
+.main-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 98, 127, 0.3); 
+  z-index: 0;
+}
+
+.main-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+.builder {
+  width: 476px;
+  height: 192px;
+}
+
+.builderp {
+  font-family: 'Coda', sans-serif;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #FFFFFF;
+}
+
+.survival {
+  width: 543px;
+  height: 108px;
+}
+
+.survivalp {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+.empowering {
+  width: 614px;
+  height: 54px;
+}
+
+.empoweringp {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+.boss {
+  display: flex;
+  gap: 10px;
+  width: max-content;
+  height: 62px;
+}
+
+.firstbtn {
+  width: 266px;
+  height: 62px;
+  border-radius: 45px;
+  background-color: #6AC7E8;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 4.5%;
+  text-transform: capitalize;
+  cursor: pointer;
+  border: none;
+}
+
+.secondbtn {
+  width: 351px;
+  height: 62px;
+  border-radius: 45px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  background: linear-gradient(180deg,
+      rgba(105, 198, 232, 0.05) 0%,
+      rgba(20, 98, 127, 0.05) 40.38%,
+      rgba(20, 98, 127, 0.05) 60%,
+      rgba(105, 198, 232, 0.05) 100%);
+  border-top: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+  cursor: pointer;
+}
+
+.union {
+  width: 20px;
+  height: 17px;
+}
+
+.vectorimg {
+  width: 9.32px;
+  height: 13.83px;
+  top: 1.33px;
+  left: 3.34px;
+  color: #FF912A;
+}
+
+.newchallengebtn {
+  
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FF912A;
+  background:
+    linear-gradient(180deg, rgba(105, 198, 232, 0.05) 0%,
+      rgba(20, 98, 127, 0.05) 40.38%,
+      rgba(20, 98, 127, 0.05) 60%,
+      rgba(105, 198, 232, 0.05) 100%);
+  width: 264px;
+  height: 36px;
+  top: 191px;
+  left: 1088px;
+  gap: 8px;
+  opacity: 1;
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  border-radius: 16px;
+  border-top: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.lonely {
+  width: 264px;
+  height: 36px;
+  top: 191px;
+  left: 1088px;
+  gap: 8px;
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  
+}
+
+.imgright{
+  padding-right: 8px;
+}
+
+@media (max-width: 991px) {
+  .main-header {
+    background: url("/images/07.png") center/cover no-repeat;
+  }
+
+  .builder {
+    width: 100%;
+    height: auto;
+  }
+
+  .builderp {
+    font-size: 48px;
+    text-align: center;
+  }
+
+  .survival {
+    width: 100%;
+    height: auto;
+  }
+
+  .survivalp {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .empowering {
+    width: 100%;
+    height: auto;
+  }
+
+  .empoweringp {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .boss {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+ .respons{
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lonely{
+    margin-top: 40px;
+
+ }
+.col-8{
+display: flex;
+justify-content: center;
+flex-direction: column;
+}
+ .col-4{
+display: flex;
+justify-content: center;
+align-items: center; 
+ }
+
+ .col-8, .col-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .firstbtn, .secondbtn, .newchallengebtn {
+    width: 100%;
+    max-width: 350px;
+  }
+ 
+ }
+
+ 

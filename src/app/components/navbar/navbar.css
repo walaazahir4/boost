@@ -1,0 +1,37 @@
+.navbar-brand {
+    width: 120px;
+    height: 46px;
+}
+
+.editheader {
+    width: 539px;
+    height: 16px;
+}
+
+.socialmediaicon {
+    width: 13px;
+    height: 13px;
+}
+
+.edit{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+@media (max-width: 991px) {
+    ul {
+        background-color: rgba(0, 0, 0);
+    }
+
+    .editheader {
+        width: 100%;
+        text-align: center;
+    }
+
+    .editresponsiveness {
+        font-size: 7px;
+    }
+}
